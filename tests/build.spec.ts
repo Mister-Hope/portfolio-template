@@ -279,6 +279,7 @@ describe("config validation", () => {
 
   it("reports a missing config file", () => {
     clearConfigs();
+
     expect(runBuildExpectingError()).toContain("No configuration file found");
   }, 120_000);
 });

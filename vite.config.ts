@@ -13,7 +13,6 @@ import { collectIconData } from "./lib/icons.js";
 import { serializeConfig } from "./lib/serializeConfig.js";
 import { ssgPlugin } from "./lib/ssgPlugin.js";
 
-// oxlint-disable-next-line unicorn/prefer-import-meta-properties -- `import.meta.dirname` resolves to Vite's temp bundle dir (`node_modules/.vite-temp`), not the project root. `import.meta.url` is rewritten by Vite to the original config file URL, so this is the only reliable way to get the root.
 const rootDir = fileURLToPath(new URL(".", import.meta.url));
 
 /**
@@ -51,7 +50,7 @@ const injectCustomCssImportPlugin = ({
     name: "inject-custom-css",
     enforce: "pre",
 
-    configResolved(config) {
+    configResolved(config): void {
       ({ root } = config);
       indexCssPath = path.resolve(root, entry).replaceAll("\\", "/");
       customCssPath = path.resolve(root, customCSS).replaceAll("\\", "/");
