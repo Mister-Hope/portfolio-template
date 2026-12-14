@@ -526,6 +526,7 @@ describe("upstream sync", () => {
       lastSyncedCommit: fixture.upstreamSha,
       lastSyncSource: "heuristic",
     });
+
     const second = fixture.run();
 
     expect(second.summary.changed).toBe(false);
