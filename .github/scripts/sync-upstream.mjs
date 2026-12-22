@@ -71,7 +71,6 @@ const DEFAULT_PROTECTED = [
   "COPYING",
   "COPYING.*",
   "AGENTS.md",
-  "CLAUDE.md",
   "SECURITY.md",
 ];
 
