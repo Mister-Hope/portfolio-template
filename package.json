@@ -43,7 +43,7 @@
     "markdown-it": "^15.2.1",
     "oxc-config-hope": "0.3.16",
     "oxfmt": "0.84.0",
-    "oxlint": "1.99.0",
+    "oxlint": "1.100.0",
     "oxlint-tsgolint": "7.1.2000",
     "rimraf": "6.1.7",
     "tailwindcss": "4.3.5",
